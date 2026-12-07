@@ -1,0 +1,170 @@
+request_id,request_date,cash_balance,inventory_value,response
+1,2025-04-01,45122.75,4875.3,"Thank you for your order request. Here is the outcome for each item you asked for:
+
+Items we can supply:
+- Glossy paper (you asked for ""200 sheets of A4 glossy paper""): 200 units at $0.20 each, 3% bulk discount applied; line total $38.80; delivery by 2025-04-01
+- Cardstock (you asked for ""100 sheets of heavy cardstock (white)""): 100 units at $0.15 each, 3% bulk discount applied; line total $14.55; delivery by 2025-04-01
+- Colored paper (you asked for ""100 sheets of colored paper (assorted colors)""): 100 units at $0.10 each, 3% bulk discount applied; line total $9.70; delivery by 2025-04-01
+Total charged: $63.05
+
+If you would like to adjust quantities or delivery dates for any item we could not supply, just let us know."
+2,2025-04-03,45122.75,4875.3,"Thank you for your order request. Here is the outcome for each item you asked for:
+
+Items we can supply:
+- Poster paper (you asked for ""colorful poster paper""): 500 units at $0.25 each, 7% bulk discount applied; line total $116.25; delivery by 2025-04-07
+- Party streamers (you asked for ""streamers""): 300 units at $0.05 each, 3% bulk discount applied; line total $14.55; delivery by 2025-04-07
+Items we cannot supply:
+- balloons: This product is not part of our catalog.
+Total charged: $130.80
+
+If you would like to adjust quantities or delivery dates for any item we could not supply, just let us know."
+3,2025-04-04,45122.75,4875.3,"The order for 10,000 sheets of A4 paper and 500 reams of printer paper is confirmed. The earliest delivery dates are April 11, 2025, for A4 paper and April 8, 2025, for printer paper, both meeting the delivery deadline of April 15, 2025. However, 5,000 sheets of A3 paper are not available as they are not part of our catalog. Please advise on how you would like to proceed regarding the A3 paper."
+4,2025-04-05,45203.57000000001,4788.85,"Thank you for your order request. Here is the outcome for each item you asked for:
+
+Items we can supply:
+- Cardstock (you asked for ""high-quality, recycled cardstock in various colors""): 500 units at $0.15 each, 7% bulk discount applied; line total $69.75; delivery by 2025-04-05
+- A4 paper (you asked for ""A4 size printer paper""): 250 units at $0.05 each, 3% bulk discount applied; line total $12.12; delivery by 2025-04-05
+Total charged: $81.87
+
+If you would like to adjust quantities or delivery dates for any item we could not supply, just let us know."
+5,2025-04-05,45250.07000000001,4738.85,"Thank you for your order request. Here is the outcome for each item you asked for:
+
+Items we can supply:
+- Colored paper (you asked for ""500 sheets of 8.5""x11"" colored paper""): 500 units at $0.10 each, 7% bulk discount applied; line total $46.50; delivery by 2025-04-05
+- Cardstock (you asked for ""300 sheets of cardstock in various colors""): 300 units at $0.15 each, 3% bulk discount applied; line total $43.65; delivery by 2025-04-09
+- Decorative adhesive tape (washi tape) (you asked for ""200 rolls of decorative washi tape""): 200 units at $0.20 each, 3% bulk discount applied; line total $38.80; delivery by 2025-04-09
+Total charged: $128.95
+
+If you would like to adjust quantities or delivery dates for any item we could not supply, just let us know."
+6,2025-04-06,45250.07000000001,4738.85,"Thank you for your order request. Here is the outcome for each item you asked for:
+
+Items we can supply:
+- Construction paper (you asked for ""colorful construction paper""): 500 units at $0.07 each, 7% bulk discount applied; line total $32.55; delivery by 2025-04-10
+- Standard copy paper (you asked for ""white printer paper""): 300 units at $0.04 each, 3% bulk discount applied; line total $11.64; delivery by 2025-04-10
+- Cardstock (you asked for ""cardstock in various colors""): 200 units at $0.15 each, 3% bulk discount applied; line total $29.10; delivery by 2025-04-10
+Total charged: $73.29
+
+If you would like to adjust quantities or delivery dates for any item we could not supply, just let us know."
+7,2025-04-07,45503.57,4438.85,"Thank you for your order request. Here is the outcome for each item you asked for:
+
+Items we can supply:
+- Glossy paper (you asked for ""glossy A4 paper""): 500 units at $0.20 each, 7% bulk discount applied; line total $93.00; delivery by 2025-04-11
+- Matte paper (you asked for ""matte A3 paper""): 1000 units at $0.18 each, 10% bulk discount applied; line total $162.00; delivery by 2025-04-14
+- Large poster paper (24x36 inches) (you asked for ""poster boards (24"" x 36"")""): 300 units at $1.00 each, 3% bulk discount applied; line total $291.00; delivery by 2025-04-07
+- Cardstock (you asked for ""heavyweight cardstock""): 200 units at $0.15 each, 3% bulk discount applied; line total $29.10; delivery by 2025-04-11
+Total charged: $575.10
+
+If you would like to adjust quantities or delivery dates for any item we could not supply, just let us know."
+8,2025-04-07,45503.57,4438.85,"Thank you for your order request. Here is the outcome for each item you asked for:
+
+Items we can supply:
+- Glossy paper (you asked for ""500 sheets of A4 glossy paper""): 500 units at $0.20 each, 7% bulk discount applied; line total $93.00; delivery by 2025-04-11
+- Matte paper (you asked for ""1000 sheets of A4 matte paper""): 1000 units at $0.18 each, 10% bulk discount applied; line total $162.00; delivery by 2025-04-14
+- Colored paper (you asked for ""2000 sheets of A5 colored paper""): 2000 units at $0.10 each, 10% bulk discount applied; line total $180.00; delivery by 2025-04-14
+- Recycled paper (you asked for ""3000 sheets of A4 recycled paper""): 3000 units at $0.08 each, 10% bulk discount applied; line total $216.00; delivery by 2025-04-14
+Total charged: $651.00
+
+If you would like to adjust quantities or delivery dates for any item we could not supply, just let us know."
+9,2025-04-07,45522.97,4418.85,"Thank you for your order request. Here is the outcome for each item you asked for:
+
+Items we can supply:
+- Glossy paper (you asked for ""100 sheets of A3 glossy paper""): 100 units at $0.20 each, 3% bulk discount applied; line total $19.40; delivery by 2025-04-07
+Items we cannot supply:
+- 50 packets of 100% recycled kraft paper envelopes: This product is not part of our catalog. Similar items we carry: Recycled paper, Kraft paper, Envelopes.
+- A4 paper: Earliest possible delivery is 2025-04-11, after your required date 2025-04-10.
+Total charged: $19.40
+
+If you would like to adjust quantities or delivery dates for any item we could not supply, just let us know."
+13,2025-04-08,45522.97,4418.85,"Thank you for your order request. Here is the outcome for each item you asked for:
+
+Items we cannot supply:
+- A4 paper: Earliest possible delivery is 2025-04-12, after your required date 2025-04-10.
+- Cardstock: Earliest possible delivery is 2025-04-12, after your required date 2025-04-10.
+None of the requested items could be supplied, so no charge applies.
+
+If you would like to adjust quantities or delivery dates for any item we could not supply, just let us know."
+12,2025-04-08,45522.97,4418.85,"Thank you for your order request. Here is the outcome for each item you asked for:
+
+Items we can supply:
+- Cardstock (you asked for ""colorful cardstock""): 200 units at $0.15 each, 3% bulk discount applied; line total $29.10; delivery by 2025-04-12
+- Standard copy paper (you asked for ""standard printer paper""): 500 units at $0.04 each, 7% bulk discount applied; line total $18.60; delivery by 2025-04-12
+- Paper napkins: 100 units at $0.02 each, 3% bulk discount applied; line total $1.94; delivery by 2025-04-12
+Total charged: $49.64
+
+If you would like to adjust quantities or delivery dates for any item we could not supply, just let us know."
+10,2025-04-08,45522.97,4418.85,"Thank you for your order request. Here is the outcome for each item you asked for:
+
+Items we can supply:
+- Glossy paper (you asked for ""high-quality glossy paper""): 500 units at $0.20 each, 7% bulk discount applied; line total $93.00; delivery by 2025-04-12
+- Cardstock (you asked for ""sturdy cardstock""): 300 units at $0.15 each, 3% bulk discount applied; line total $43.65; delivery by 2025-04-12
+Total charged: $136.65
+
+If you would like to adjust quantities or delivery dates for any item we could not supply, just let us know."
+11,2025-04-08,45522.97,4418.85,"Thank you for your order request. Here is the outcome for each item you asked for:
+
+Items we can supply:
+- Glossy paper (you asked for ""A3 glossy paper""): 500 units at $0.20 each, 7% bulk discount applied; line total $93.00; delivery by 2025-04-12
+- Matte paper (you asked for ""A4 matte paper""): 300 units at $0.18 each, 3% bulk discount applied; line total $52.38; delivery by 2025-04-12
+Total charged: $145.38
+
+If you would like to adjust quantities or delivery dates for any item we could not supply, just let us know."
+14,2025-04-09,45503.520000000004,4427.55,"Thank you for your order request. Here is the outcome for each item you asked for:
+
+Items we can supply:
+- Cardstock: 500 units at $0.15 each, 7% bulk discount applied; line total $69.75; delivery by 2025-04-13
+Items we cannot supply:
+- A4 paper: Earliest possible delivery is 2025-04-16, after your required date 2025-04-15.
+- Poster paper: Earliest possible delivery is 2025-04-16, after your required date 2025-04-15.
+Total charged: $69.75
+
+If you would like to adjust quantities or delivery dates for any item we could not supply, just let us know."
+15,2025-04-12,45658.02999999999,4210.15,"Thank you for your order request. Here is the outcome for each item you asked for:
+
+Items we cannot supply:
+- A4 paper: Earliest possible delivery is 2025-04-19, after your required date 2025-04-15.
+- Colored paper: Earliest possible delivery is 2025-04-19, after your required date 2025-04-15.
+- 500 reams of cardboard for signage: This product is not part of our catalog.
+None of the requested items could be supplied, so no charge applies.
+
+If you would like to adjust quantities or delivery dates for any item we could not supply, just let us know."
+16,2025-04-13,45648.42999999999,4214.5,"Thank you for your order request. Here is the outcome for each item you asked for:
+
+Items we can supply:
+- A4 paper (you asked for ""500 sheets of A4 printer paper""): 500 units at $0.05 each, 7% bulk discount applied; line total $23.25; delivery by 2025-04-17
+- Construction paper (you asked for ""200 sheets of colorful construction paper""): 200 units at $0.07 each, 3% bulk discount applied; line total $13.58; delivery by 2025-04-17
+Total charged: $36.83
+
+If you would like to adjust quantities or delivery dates for any item we could not supply, just let us know."
+17,2025-04-14,45476.99,4182.0,"Thank you for your order request. Here is the outcome for each item you asked for:
+
+Items we can supply:
+- Paper plates (you asked for ""paper plates (biodegradable)""): 500 units at $0.10 each, 7% bulk discount applied; line total $46.50; delivery by 2025-04-14
+Items we cannot supply:
+- A4 paper: Earliest possible delivery is 2025-04-21, after your required date 2025-04-15.
+- Colored paper: Earliest possible delivery is 2025-04-18, after your required date 2025-04-15.
+- Paper napkins: Earliest possible delivery is 2025-04-21, after your required date 2025-04-15.
+- Paper cups: Earliest possible delivery is 2025-04-21, after your required date 2025-04-15.
+Total charged: $46.50
+
+If you would like to adjust quantities or delivery dates for any item we could not supply, just let us know."
+18,2025-04-14,45496.39,4162.0,"Thank you for your order request. Here is the outcome for each item you asked for:
+
+Items we can supply:
+- Colored paper (you asked for ""200 sheets of colored paper in assorted colors""): 200 units at $0.10 each, 3% bulk discount applied; line total $19.40; delivery by 2025-04-14
+Items we cannot supply:
+- Cardstock: Earliest possible delivery is 2025-04-18, after your required date 2025-04-15.
+- Standard copy paper: Earliest possible delivery is 2025-04-21, after your required date 2025-04-15.
+Total charged: $19.40
+
+If you would like to adjust quantities or delivery dates for any item we could not supply, just let us know."
+19,2025-04-15,45496.39,4162.0,"Thank you for your order request. Here is the outcome for each item you asked for:
+
+Items we can supply:
+- Cardstock (you asked for ""1000 sheets of cardstock in assorted colors""): 1000 units at $0.15 each, 10% bulk discount applied; line total $135.00; delivery by 2025-04-19
+Items we cannot supply:
+- Glossy paper: Earliest possible delivery is 2025-04-22, after your required date 2025-04-20.
+- Matte paper: Earliest possible delivery is 2025-04-22, after your required date 2025-04-20.
+Total charged: $135.00
+
+If you would like to adjust quantities or delivery dates for any item we could not supply, just let us know."
+20,2025-04-17,45496.19,4165.7,"We can fulfill the order for 5,000 flyers, which are available for delivery by April 24, 2025. However, the requests for 2,000 posters and 10,000 tickets cannot be satisfied as they are not part of our catalog. You may want to explore alternative sources or discuss substituting those items with something that serves a similar purpose. Thank you!"

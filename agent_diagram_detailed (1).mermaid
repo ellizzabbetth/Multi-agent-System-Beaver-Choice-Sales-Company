@@ -1,0 +1,51 @@
+flowchart TD
+    CUST(["Customer<br/>request text + request date"])
+    REPLY(["Customer reply<br/>items, prices, discounts, delivery dates,<br/>reasons for unfulfilled lines"])
+
+    subgraph ORCH["ORCHESTRATOR AGENT - Responsibility: parse the request, delegate, merge results, write the final reply. No tools of its own."]
+        O["Orchestrator<br/>1. Extract items, quantities, deadline<br/>2. Delegate in order: Inventory, Quoting, Ordering<br/>3. Compose customer-safe reply"]
+    end
+
+    subgraph INV["INVENTORY AGENT - Responsibility: stock levels, catalog name matching, supplier lead times, reorders"]
+        direction TB
+        I1["find_catalog_items<br/>Purpose: map customer wording to catalog names<br/>Helpers: none, uses CATALOG list"]
+        I2["check_all_inventory<br/>Purpose: list all stock and items at or below minimum<br/>Helpers: get_all_inventory"]
+        I3["check_item_stock<br/>Purpose: stock level of one item<br/>Helpers: get_stock_level"]
+        I4["estimate_supplier_delivery<br/>Purpose: when a supplier order would arrive<br/>Helpers: get_supplier_delivery_date"]
+        I5["reorder_stock<br/>Purpose: buy stock from supplier, log the cost<br/>Helpers: get_cash_balance, get_supplier_delivery_date, create_transaction"]
+    end
+
+    subgraph QUO["QUOTING AGENT - Responsibility: pricing, bulk discounts, earliest delivery per line. Never writes to the database"]
+        direction TB
+        Q1["find_catalog_items<br/>Purpose: validate item names before pricing<br/>Helpers: none, uses CATALOG list"]
+        Q2["get_quote_history<br/>Purpose: look at similar past quotes to guide pricing<br/>Helpers: search_quote_history"]
+        Q3["generate_quote<br/>Purpose: price lines with tiered discount, check stock and lead time<br/>Helpers: get_stock_level, get_supplier_delivery_date"]
+    end
+
+    subgraph ORD["ORDERING AGENT - Responsibility: finalize sales, restock if needed, record transactions, reject impossible lines with a reason"]
+        direction TB
+        R1["find_catalog_items<br/>Purpose: validate item names before ordering<br/>Helpers: none, uses CATALOG list"]
+        R2["check_financial_health<br/>Purpose: internal cash and inventory check, never shown to customer<br/>Helpers: generate_financial_report, get_cash_balance"]
+        R3["fulfill_order<br/>Purpose: per line, restock if short, check deadline, record the sale<br/>Helpers: get_stock_level, get_supplier_delivery_date, get_cash_balance, create_transaction"]
+    end
+
+    DB[("SQLite database munder_difflin.db<br/>tables: inventory, transactions, quotes, quote_requests")]
+
+    CUST -->|"request + date"| O
+    O -->|"items, quantities, date"| INV
+    INV -->|"stock status, reorder results"| O
+    O -->|"items, quantities, date"| QUO
+    QUO -->|"line items, total, earliest delivery"| O
+    O -->|"items, quantities, date, deadline"| ORD
+    ORD -->|"fulfilled lines, unfulfilled lines with reasons, total charged"| O
+    O --> REPLY
+
+    I1 -.->|"item names"| I2
+    I2 -->|"read stock"| DB
+    I3 -->|"read stock"| DB
+    I4 -->|"read supplier lead time rules"| DB
+    I5 -->|"write stock_orders row"| DB
+    Q2 -->|"read past quotes"| DB
+    Q3 -->|"read stock"| DB
+    R2 -->|"read cash, inventory value"| DB
+    R3 -->|"read stock, write stock_orders and sales rows"| DB
